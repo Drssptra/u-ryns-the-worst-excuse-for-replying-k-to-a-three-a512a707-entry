@@ -16,9 +16,9 @@ const { mkdirSync, writeFileSync } = require("node:fs");
 const { join } = require("node:path");
 
 const excuse =
-  "Sorry, I read all three paragraphs, rehearsed a heartfelt reply " +
-  "in the shower, and then my phone autocorrected my entire emotional " +
-  "range down to one letter: k.";
+  "Sorry, I read all three paragraphs twice, rehearsed a heartfelt reply " +
+  "in the shower with hand gestures, and then my phone autocorrected my " +
+  "entire emotional range down to one letter: k.";
 
 // The kit's gate: entry.txt must be 1 to 280 characters, one line.
 const MAX_CHARS = 280;
